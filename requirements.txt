@@ -1,0 +1,8 @@
+streamlit>=1.41
+numpy
+scipy
+pandas
+soundfile
+joblib
+# Pakai versi scikit-learn yang SAMA dengan saat training (cek: pip show scikit-learn di Colab/notebook kamu)
+scikit-learn
