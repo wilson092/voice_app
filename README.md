@@ -81,8 +81,8 @@ voice_app/
 ### 1. Clone repositori
 
 ```bash
-git clone https://github.com/<username>/<nama-repo>.git
-cd <nama-repo>
+git clone https://github.com/wilson092/voice_app.git
+cd voice_app
 ```
 
 > Jika kamu mengunduh ZIP, ekstrak lalu masuk ke foldernya.
@@ -164,6 +164,3 @@ Python · Streamlit · scikit-learn · NumPy · SciPy · pandas · soundfile · 
 
 ---
 
-## 📄 Lisensi
-
-Tentukan lisensi sesuai kebutuhan (mis. MIT) dan tambahkan file `LICENSE` di root repositori.
