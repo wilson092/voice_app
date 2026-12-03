@@ -2,7 +2,6 @@
 
 Aplikasi web (Streamlit) untuk menguji model klasifikasi gender berbasis suara menggunakan **suara asli** kamu. Rekam langsung dari mikrofon atau upload file **WAV / MP3**, lalu prediksi dilakukan oleh tiga model sekaligus: **MLP**, **SVM**, dan **Random Forest**.
 
-> Proyek ini adalah demo untuk keperluan pembelajaran. Model mengklasifikasikan pola akustik berdasarkan dataset `voice.csv`, **bukan** penentu identitas gender seseorang.
 
 ---
 
@@ -20,7 +19,6 @@ Aplikasi web (Streamlit) untuk menguji model klasifikasi gender berbasis suara m
 
 ## 🧠 Cara kerja
 
-Dataset `voice.csv` berisi **angka**, bukan audio. Angka-angka itu adalah 20 fitur akustik yang diekstrak dari rekaman suara. Karena itu suara baru harus melalui tahap ekstraksi fitur yang sama sebelum masuk ke model.
 
 ```
 Suara (mic / WAV / MP3)
